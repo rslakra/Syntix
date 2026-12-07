@@ -4,10 +4,10 @@
   "main": "index.ts",
   "dependencies": {
     "@expo-google-fonts/cabin": "^0.4.2",
-    "@expo/metro-runtime": "~58.0.17",
+    "@expo/metro-runtime": "~58.0.18",
     "@expo/vector-icons": "^15.0.2",
     "@react-native-async-storage/async-storage": "3.1.1",
-    "expo": "~58.1.0",
+    "expo": "~58.1.1",
     "expo-audio": "~58.0.12",
     "expo-camera": "~58.0.14",
     "expo-document-picker": "~58.0.5",
@@ -17,7 +17,7 @@
     "react-dom": "19.3.1",
     "react-native": "0.88.1",
     "react-native-safe-area-context": "~5.11.1",
-    "react-native-svg": "15.16.1",
+    "react-native-svg": "15.16.2",
     "react-native-web": "^0.21.4"
   },
   "devDependencies": {
